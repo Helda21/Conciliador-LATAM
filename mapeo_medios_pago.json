@@ -1,0 +1,17 @@
+{
+  "version": "1.0",
+  "ultima_actualizacion": "2024-01-15",
+  "mapeos_estaticos": {
+    "MASTERCARD": ["MASTER CARD", "MC", "MASTERCARD CREDIT", "MASTERCARD DEBIT"],
+    "VISA": ["VISA", "VISA CREDIT", "VISA DEBIT", "VISA ELECTRON"],
+    "AMEX": ["AMEX", "AMERICAN EXPRESS", "AMERICANEXPRESS"],
+    "MANDATO DE MARCAS": ["MANDATO MARCAS", "MANDATE", "BRAND MANDATE"],
+    "REVENUE_FX": ["REVENUE-FX", "REVENUE FX", "FX REVENUE", "FOREIGN EXCHANGE"],
+    "- NONE -": ["NONE", "SIN MEDIO", "NO MEDIO", "SIN METODO"]
+  },
+  "config_fuzzy": {
+    "umbral_minimo": 80,
+    "usar_fuzzy": true,
+    "scorer": "token_sort_ratio"
+  }
+}
